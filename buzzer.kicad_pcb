@@ -115189,7 +115189,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "Rev A  ·  2026-12-18"
+	(gr_text "Mk. Alpha v1  ·  2026-12-18"
 		(at 105.362802 82.949999 0)
 		(layer "F.SilkS")
 		(uuid "9c9eadc2-5c0a-439d-9b20-0ee248ad0b16")
@@ -115568,7 +115568,7 @@
 			(justify right)
 		)
 	)
-	(gr_text "SCIENCE BOWL BUZZER  Rev A"
+	(gr_text "SCIENCE BOWL BUZZER  Mk. Alpha v1"
 		(at 99.999999 91.999999 0)
 		(layer "B.SilkS")
 		(uuid "ba804717-169e-47ee-8425-23f3a406b94b")
