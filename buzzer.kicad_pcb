@@ -115189,8 +115189,8 @@
 			(justify left)
 		)
 	)
-	(gr_text "Mk. Alpha v1  ·  2026-12-18"
-		(at 105.362802 82.949999 0)
+	(gr_text "Mk. Alpha v1  2026-12-18"
+		(at 97.362802 82.949999 0)
 		(layer "F.SilkS")
 		(uuid "9c9eadc2-5c0a-439d-9b20-0ee248ad0b16")
 		(effects
@@ -115202,7 +115202,7 @@
 		)
 	)
 	(gr_text "© 2026 Yuva Gade"
-		(at 105.362802 84.749999 0)
+		(at 97.362802 84.749999 0)
 		(layer "F.SilkS")
 		(uuid "1a1329b7-3ecc-46f5-83f7-948db98a79a0")
 		(effects
@@ -115533,7 +115533,7 @@
 		)
 	)
 	(gr_text "SCIENCE BOWL BUZZER"
-		(at 105.362802 80.849999 0)
+		(at 97.362802 80.849999 0)
 		(layer "F.SilkS")
 		(uuid "f03a6fcd-36ec-4f4e-8466-701b8d8d4775")
 		(effects

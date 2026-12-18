@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\ssudh\\Desktop\\buzzerv1 (noscreen)\\buzzer.kicad_sch")
-		(date "2026-12-18T16:17:18")
+		(date "2026-12-18T16:20:54")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
