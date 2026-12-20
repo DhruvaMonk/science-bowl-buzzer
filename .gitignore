@@ -16,3 +16,17 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
+
+# Build output and generated caches
+build/
+out/
+__pycache__/
+*.pyc
+
+# Secrets and local environment
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
